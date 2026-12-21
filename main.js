@@ -45,7 +45,7 @@ const ES = {
   "exp.b1":
     "Desarrollé <strong>PescaREC desde cero</strong> y participé en su publicación en Google Play: una app gubernamental en producción para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
   "exp.apps":
-    "Desarrollé desde cero y publiqué en Google Play las apps Android <strong>Smart Guardian</strong> (seguridad personal), <strong>Ríos de Luz</strong> (turismo, mapas y pagos), <strong>Ayuntamiento de Reinosa</strong> (servicios municipales), <strong>IERP Fichajes</strong> (control horario), <strong>iERP Casa</strong> (comunidades de vecinos) y <strong>Valladolid Now</strong> (ayudas públicas personalizadas).",
+    "Participé en rediseños, nuevas funcionalidades y mantenimiento de otras apps con gran volumen de usuarios como <strong>FFCV (más de 500K descargas)</strong>, <strong>RFEBM (más de 100K)</strong>, RFET, iSquad, Radio Marca Valladolid y FERugby.",
   "exp.b2":
     "Diseñé e implementé <strong>funcionalidades offline-first</strong> con Room, para que los usuarios consulten documentos guardados en local y gestionen borradores de informes sin conexión a internet.",
   "exp.b3":
