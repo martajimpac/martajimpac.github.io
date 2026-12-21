@@ -145,3 +145,51 @@ toggle.addEventListener("click", () => setLang(document.documentElement.lang ===
 
 const saved = localStorage.getItem("lang");
 setLang(saved || (navigator.language.toLowerCase().startsWith("es") ? "es" : "en"));
+
+/* ---------- Motion extras ---------- */
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Scroll progress bar
+const bar = document.createElement("div");
+bar.className = "progress";
+document.body.prepend(bar);
+const updateBar = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+};
+addEventListener("scroll", updateBar, { passive: true });
+updateBar();
+
+// Cursor spotlight on cards
+document.querySelectorAll(".card, .skill, .job").forEach((el) => {
+  el.addEventListener("pointermove", (e) => {
+    const r = el.getBoundingClientRect();
+    el.style.setProperty("--mx", `${e.clientX - r.left}px`);
+    el.style.setProperty("--my", `${e.clientY - r.top}px`);
+  });
+});
+
+// Count-up for download numbers (e.g. "500K+")
+if (!reduceMotion) {
+  const countObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      countObserver.unobserve(el);
+      const [, num, suffix] = el.dataset.final.match(/^(\d+)(.*)$/);
+      const target = +num, start = performance.now(), dur = 1400;
+      const step = (t) => {
+        const p = Math.min((t - start) / dur, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  document.querySelectorAll(".mini-num").forEach((el) => {
+    if (!/^\d+/.test(el.textContent.trim())) return;
+    el.dataset.final = el.textContent.trim();
+    el.textContent = "0" + el.dataset.final.replace(/^\d+/, "");
+    countObserver.observe(el);
+  });
+}

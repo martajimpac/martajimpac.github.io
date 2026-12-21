@@ -208,3 +208,86 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
   .hero { padding-top: 64px; }
   .section { padding: 72px 0; }
 }
+
+/* ---------- MOTION ---------- */
+/* Scroll progress bar */
+.progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 100%; z-index: 20;
+  background: linear-gradient(90deg, var(--accent), #7fd6a9);
+  transform-origin: 0 50%; transform: scaleX(0);
+}
+
+/* Floating blobs behind the hero */
+.hero { position: relative; isolation: isolate; }
+.hero::before, .hero::after {
+  content: ""; position: absolute; z-index: -1; border-radius: 50%;
+  filter: blur(70px); opacity: .55; pointer-events: none;
+}
+.hero::before {
+  width: 420px; height: 420px; right: -60px; top: 20px;
+  background: radial-gradient(circle, #9fe0bd 0%, transparent 70%);
+  animation: float-a 14s ease-in-out infinite alternate;
+}
+.hero::after {
+  width: 340px; height: 340px; left: -120px; bottom: -40px;
+  background: radial-gradient(circle, #f3d9a8 0%, transparent 70%);
+  animation: float-b 18s ease-in-out infinite alternate;
+}
+@keyframes float-a { to { transform: translate(-80px, 60px) scale(1.15); } }
+@keyframes float-b { to { transform: translate(90px, -50px) scale(.9); } }
+
+/* Hero entrance, staggered */
+.hero-text > *, .portrait { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+.hero-text > :nth-child(1) { animation-delay: .05s; }
+.hero-text > :nth-child(2) { animation-delay: .15s; }
+.hero-text > :nth-child(3) { animation-delay: .25s; }
+.hero-text > :nth-child(4) { animation-delay: .35s; }
+.hero-text > :nth-child(5) { animation-delay: .45s; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+
+/* Portrait: entrance, then a slow organic morph */
+.portrait { animation: pop 1s cubic-bezier(.2,.7,.2,1) .2s both, morph 12s ease-in-out 1.2s infinite; }
+@keyframes pop { from { opacity: 0; transform: scale(.85) rotate(-4deg); } }
+@keyframes morph {
+  0%, 100% { border-radius: 50% 50% 24px 50%; }
+  33% { border-radius: 42% 58% 50% 30% / 50% 40% 60% 50%; }
+  66% { border-radius: 58% 42% 36% 54% / 40% 56% 44% 60%; }
+}
+
+/* Name with a sweeping green shine */
+.hero .hero-text > h1 {
+  background: linear-gradient(100deg, var(--ink) 40%, var(--accent) 50%, var(--ink) 60%);
+  background-size: 250% 100%; background-position: 100% 0;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: rise .8s cubic-bezier(.2,.7,.2,1) .15s both, shine 3.5s ease 1s 1 forwards;
+}
+@keyframes shine { to { background-position: 0 0; } }
+
+/* Logo dot pulse */
+.logo span { display: inline-block; animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.5); } }
+
+/* Buttons: arrow nudge + soft lift */
+.btn { transition: transform .2s ease, box-shadow .2s ease, background .15s ease; }
+.btn-primary:hover { box-shadow: 0 10px 24px -10px rgba(31,138,91,.7); background: var(--accent); }
+
+/* Cards: cursor-following spotlight */
+.card, .skill, .job { position: relative; overflow: hidden; }
+.card::after, .skill::after, .job::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(31,138,91,.12), transparent 60%);
+  transition: opacity .3s ease;
+}
+.card:hover::after, .skill:hover::after, .job:hover::after { opacity: 1; }
+.tags li { transition: transform .15s ease, background .15s ease; }
+.tags li:hover { transform: translateY(-2px); background: #c4e8d4; }
+
+/* Staggered reveal for grid items */
+.grid > .reveal:nth-child(3n+2) { transition-delay: .08s; }
+.grid > .reveal:nth-child(3n) { transition-delay: .16s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .hero .hero-text > h1 { background-position: 0 0; }
+  .progress { display: none; }
+}
