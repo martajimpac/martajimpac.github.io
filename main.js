@@ -25,7 +25,6 @@ const ES = {
   "hero.eyebrow": "Desarrolladora Android y Mobile · Valladolid, España",
   "hero.lead":
     "Ingeniera Informática con más de 3 años desarrollando apps móviles en producción. He participado en el desarrollo, rediseño y evolución de muchas apps Android de administración pública, deporte, pesca, turismo, streaming, medios y seguridad personal.",
-  "hero.cv": "Descargar CV",
   "hero.contact": "Contactar",
 
 
