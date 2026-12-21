@@ -114,7 +114,7 @@ const ES = {
   "proj.documind.desc": "App de documentos con IA que explora el procesamiento de documentos y funcionalidades basadas en LLMs.",
 
   "contact.title": "Construyamos algo juntos.",
-  "contact.sub": "Abierta a nuevas oportunidades en Android y desarrollo móvil. Español (nativo) · Inglés (B2).",
+  "contact.sub": "Abierta a nuevas oportunidades en Android y desarrollo móvil. Español (nativo) · Inglés (C1).",
 };
 
 const i18nEls = document.querySelectorAll("[data-i18n]");
