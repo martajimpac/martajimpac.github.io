@@ -41,21 +41,24 @@ const ES = {
 
   "exp.eyebrow": "Experiencia",
   "exp.title": "Dónde he trabajado",
-  "exp.date": "Mar 2023 — May 2026",
+  "exp.date": "Jun 2023 — May 2026",
   "exp.role": "Desarrolladora Android · TOOOLS",
   "exp.b1":
-    "Desarrollo y mantenimiento de apps Android nativas en producción (FFCV, RFEBM, iPesca, PescaREC, iSquad TV y más), algunas con más de <strong>500.000 descargas</strong>.",
+    "Desarrollé <strong>PescaREC desde cero</strong> y participé en su publicación en Google Play: una app gubernamental en producción para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
   "exp.b2":
-    "Desarrollo de funcionalidades con <strong>Kotlin</strong> y Android SDK aplicando <strong>Clean Architecture, MVVM</strong> y principios SOLID.",
-  "exp.b3": "Interfaces de usuario con <strong>Jetpack Compose</strong> y XML siguiendo Material Design.",
+    "Diseñé e implementé <strong>funcionalidades offline-first</strong> con Room, para que los usuarios consulten documentos guardados en local y gestionen borradores de informes sin conexión a internet.",
+  "exp.b3":
+    "Construí flujos de datos reactivos para gestionar el contexto del usuario y mantener la consistencia de los datos al cambiar entre usuarios representados.",
   "exp.b4":
-    "Funcionalidades multiplataforma con <strong>Kotlin Multiplatform</strong>, compartiendo lógica de negocio entre Android e iOS.",
+    "Refactoricé apps Android existentes siguiendo <strong>Clean Architecture</strong>, mejorando la separación de responsabilidades, la modularidad y la mantenibilidad y reduciendo el acoplamiento entre capas.",
   "exp.b5":
-    "Integración de APIs REST y persistencia local con el patrón Repository y estrategias <strong>offline-first</strong>.",
+    "Desarrollé y mantuve <strong>apps para Android TV y Fire TV</strong> con Kotlin, Leanback y ExoPlayer/Media3, integrando streaming en directo y fuentes de contenido como HLS y YouTube.",
   "exp.b6":
-    "Gestión de flujos asíncronos con <strong>Coroutines y Flow</strong>, y tests unitarios, de integración y de UI.",
+    "Integré <strong>APIs REST y servicios de Firebase</strong> (Crashlytics, Cloud Messaging, Authentication) para la comunicación con el backend, notificaciones push, autenticación y monitorización.",
   "exp.b7":
-    "Colaboración con equipos de UX/UI, backend y otros equipos técnicos en análisis de requisitos, diseño de soluciones y nuevas funcionalidades.",
+    "Escribí tests unitarios y de integración con JUnit, MockK, Turbine y MockWebServer para validar ViewModels, flujos de datos asíncronos y repositorios.",
+  "exp.b8":
+    "Implementé interfaces con <strong>Jetpack Compose</strong>, trasladando especificaciones de diseño a interfaces adaptables siguiendo las guías de Material Design.",
   "edu.eyebrow": "Formación",
   "edu.title": "Grado en Ingeniería Informática — Mención en Computación",
   "edu.school": "Universidad de Valladolid · 2018 — 2025",
