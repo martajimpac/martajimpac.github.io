@@ -65,10 +65,10 @@ const ES = {
   "built.eyebrow": "01 — Desde cero",
   "built.title": "Aplicaciones que he desarrollado de principio a fin",
   "built.sub": "Responsabilidad completa de la parte Android: arquitectura, implementación y publicación en producción.",
-  "built.lead": "Desarrolladora Android principal",
+  "built.lead": "Única desarrolladora Android",
   "built.pescarec.metric": "Más de 50K descargas",
   "built.pescarec.desc":
-    "Lideré el desarrollo Android y construí la app desde cero, asumiendo toda la parte Android del proyecto: desde la primera línea de código hasta las versiones en producción. Los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación.",
+    "Como única desarrolladora Android, construí la app desde cero, asumiendo toda la parte Android del proyecto: desde la primera línea de código hasta las versiones en producción. Los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación.",
   "app.smartguardian":
     "App de seguridad personal con alertas de emergencia automáticas, envío de ubicación GPS y monitorización en segundo plano.",
   "app.riosdeluz":
