@@ -77,6 +77,10 @@ const ES = {
   "app.retired": "Retirada de Google Play",
   "app.valladolidnow": "Proyecto digital municipal y empresarial para la ciudad de Valladolid.",
 
+  "contrib.downloads": "descargas",
+  "tag.sports": "Deporte",
+  "tag.media": "Medios",
+  "tag.streaming": "Streaming",
   "tag.publicadmin": "Administración pública",
   "tag.fishing": "Pesca",
   "tag.licensing": "Licencias",
@@ -98,7 +102,7 @@ const ES = {
   "contrib.sub":
     "Rediseños, modernización, nuevas funcionalidades y mantenimiento continuo en federaciones deportivas, el ecosistema iSquad, medios y plataformas de streaming.",
   "contrib.note":
-    "Descargas en Google Play (longitud de barra en escala logarítmica). Además de otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
+    "Descargas en Google Play. Además de otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
 
   "proj.eyebrow": "03 — Personales y académicos",
   "proj.title": "Más allá de Android",
