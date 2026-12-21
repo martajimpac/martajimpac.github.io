@@ -40,7 +40,7 @@ const ES = {
   "skills.tools": "Herramientas e IA",
   "exp.eyebrow": "Experiencia",
   "exp.title": "Dónde he trabajado",
-  "exp.date": "Jun 2023 — May 2026",
+  "exp.date": "Mar 2023 — May 2026",
   "exp.role": "Desarrolladora Android · TOOOLS",
   "exp.b1":
     "Desarrollé <strong>PescaREC desde cero</strong> y participé en su publicación en Google Play: una app gubernamental en producción para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
