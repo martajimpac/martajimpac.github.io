@@ -42,7 +42,7 @@ const ES = {
   "exp.date": "Mar 2023 — May 2026",
   "exp.role": "Desarrolladora Android · TOOOLS",
   "exp.b1":
-    "Desarrollé <strong>PescaREC desde cero</strong> y participé en su publicación en Google Play: una app gubernamental en producción para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
+    "Desarrollé <strong>PescaREC desde cero</strong> y la publiqué yo sola en Google Play: una app gubernamental para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
   "exp.apps":
     "Participé en rediseños, nuevas funcionalidades y mantenimiento de otras apps con gran volumen de usuarios como <strong>FFCV (más de 500K descargas)</strong>, <strong>RFEBM (más de 100K)</strong>, RFET, iSquad, Radio Marca Valladolid y FERugby.",
   "exp.b2":
@@ -69,7 +69,7 @@ const ES = {
   "built.lead": "Única desarrolladora Android",
   "built.pescarec.metric": "Más de 50K descargas",
   "built.pescarec.desc":
-    "Como única desarrolladora Android, construí la app desde cero, asumiendo toda la parte Android del proyecto: desde la primera línea de código hasta las versiones en producción. Los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación.",
+    "Como única desarrolladora Android, construí la app desde cero, asumiendo toda la parte Android del proyecto: desde la primera línea de código hasta las versiones en producción y su publicación en Google Play. Es una app gubernamental en la que los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación.",
   "app.smartguardian":
     "App de seguridad personal con alertas de emergencia automáticas, envío de ubicación GPS y monitorización en segundo plano.",
   "app.riosdeluz":
