@@ -35,7 +35,7 @@ const ES = {
   "skills.lang": "Lenguajes y multiplataforma",
   "skills.android": "Android",
   "skills.arch": "Arquitectura y asincronía",
-  "skills.backend": "Red y backend",
+  "skills.backend": "Backend y cloud",
   "skills.testing": "Testing y calidad",
   "skills.tools": "Herramientas e IA",
   "exp.eyebrow": "Experiencia",
