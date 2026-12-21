@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marta Jiménez Pacheco — Android &amp; Mobile Developer</title>
+  <meta name="description" content="Portfolio of Marta Jiménez Pacheco, Android and mobile developer (Kotlin, Jetpack Compose, KMP, Flutter) based in Valladolid, Spain." />
+  <meta property="og:title" content="Marta Jiménez Pacheco — Android &amp; Mobile Developer" />
+  <meta property="og:description" content="19+ Android apps in production, 725K+ combined downloads." />
+  <meta property="og:image" content="assets/photo.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2316181d'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%237fd6a9' font-family='Georgia'>M</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">marta<span>.</span></a>
+      <nav>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#built" data-i18n="nav.apps">Apps</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <button class="lang" id="lang-toggle" type="button" aria-label="Cambiar a español">ES</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Android &amp; Mobile Developer · Valladolid, Spain</p>
+        <h1>Marta Jiménez <em>Pacheco</em></h1>
+        <p class="lead" data-i18n="hero.lead">
+          Computer Engineer with 3+ years building production mobile apps. I've contributed to the
+          development, redesign and evolution of the entire TOOOLS Android portfolio — public
+          administration, sports, fishing, tourism, streaming, media and personal safety.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="marta_jimenez_cv.pdf" target="_blank" rel="noopener" data-i18n="hero.cv">Download CV</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="hero.contact">Get in touch</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/martajimpac" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/marta-jimenez-pacheco" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:martajimpac@gmail.com">martajimpac@gmail.com</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/photo.jpg" alt="Marta Jiménez Pacheco" width="600" height="600" />
+    </section>
+
+    <section class="container">
+      <dl class="stats">
+        <div><dt>3+</dt><dd data-i18n="stats.years">Years of professional experience</dd></div>
+        <div><dt>19+</dt><dd data-i18n="stats.apps">Android apps in production</dd></div>
+        <div><dt>725K+</dt><dd data-i18n="stats.downloads">Combined downloads</dd></div>
+        <div><dt>7</dt><dd data-i18n="stats.scratch">Apps built from scratch</dd></div>
+      </dl>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="skills.eyebrow">Toolbox</p>
+        <h2 data-i18n="skills.title">Technical skills</h2>
+      </div>
+      <div class="skills reveal">
+        <div class="skill">
+          <h3 data-i18n="skills.core">Languages &amp; core</h3>
+          <ul class="tags"><li>Kotlin</li><li>Java</li><li>Dart</li><li>Python</li><li>Coroutines</li><li>Flow</li><li>AsyncIO</li></ul>
+        </div>
+        <div class="skill">
+          <h3 data-i18n="skills.arch">Architecture</h3>
+          <ul class="tags"><li>Clean Architecture</li><li>MVVM</li><li>MVI</li><li>Dependency Injection</li><li>SOLID</li></ul>
+        </div>
+        <div class="skill">
+          <h3 data-i18n="skills.ui">UI &amp; cross-platform</h3>
+          <ul class="tags"><li>Jetpack Compose</li><li>XML</li><li>Material Design</li><li>Kotlin Multiplatform</li><li>Flutter</li></ul>
+        </div>
+        <div class="skill">
+          <h3 data-i18n="skills.data">Data &amp; persistence</h3>
+          <ul class="tags"><li>Room</li><li>Retrofit</li><li>Supabase</li><li>Firebase</li><li>SQL / NoSQL</li><li>Offline-first</li></ul>
+        </div>
+        <div class="skill">
+          <h3 data-i18n="skills.testing">Testing &amp; quality</h3>
+          <ul class="tags"><li>JUnit 5</li><li>MockK</li><li>Turbine</li><li>Espresso</li><li data-i18n="skills.unitint">Unit &amp; integration tests</li></ul>
+        </div>
+        <div class="skill">
+          <h3 data-i18n="skills.backend">Backend, tools &amp; AI</h3>
+          <ul class="tags"><li>FastAPI</li><li>REST APIs</li><li>Git / GitHub</li><li>CI/CD</li><li>Jira</li><li>LLMs</li><li>AI agents</li><li>Spec-Driven Development</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="exp.eyebrow">Experience</p>
+          <h2 data-i18n="exp.title">Where I've worked</h2>
+        </div>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-meta">
+              <p class="job-date" data-i18n="exp.date">Mar 2023 — May 2026</p>
+            </div>
+            <div class="job-body">
+              <h3 data-i18n="exp.role">Android Developer · TOOOLS</h3>
+              <ul class="bullets">
+                <li data-i18n="exp.b1">Developed and maintained native Android apps in production (FFCV, RFEBM, iPesca, PescaREC, iSquad TV and more), some with over <strong>500,000 downloads</strong>.</li>
+                <li data-i18n="exp.b2">Built features with <strong>Kotlin</strong> and the Android SDK applying <strong>Clean Architecture, MVVM</strong> and SOLID principles.</li>
+                <li data-i18n="exp.b3">Created user interfaces with <strong>Jetpack Compose</strong> and XML following Material Design.</li>
+                <li data-i18n="exp.b4">Implemented cross-platform features with <strong>Kotlin Multiplatform</strong>, sharing business logic between Android and iOS.</li>
+                <li data-i18n="exp.b5">Integrated REST APIs and local persistence with the Repository pattern and <strong>offline-first</strong> strategies.</li>
+                <li data-i18n="exp.b6">Managed async data flows with <strong>Coroutines and Flow</strong>, and wrote unit, integration and UI tests.</li>
+                <li data-i18n="exp.b7">Collaborated with UX/UI, backend and other technical teams on requirements, solution design and new features.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job reveal">
+            <div class="job-meta">
+              <p class="job-date">2018 — 2025</p>
+            </div>
+            <div class="job-body">
+              <h3 data-i18n="edu.title">BSc in Computer Engineering</h3>
+              <p class="muted" data-i18n="edu.school">University of Valladolid</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILT FROM SCRATCH -->
+    <section id="built" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="built.eyebrow">01 — Built from scratch</p>
+        <h2 data-i18n="built.title">Applications I developed end to end</h2>
+        <p class="section-sub" data-i18n="built.sub">Full ownership of the Android side: architecture, implementation and production releases.</p>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature-badge" data-i18n="built.lead">Lead Android developer</div>
+        <div class="feature-body">
+          <h3>PescaREC</h3>
+          <p class="metric" data-i18n="built.pescarec.metric">50K+ downloads</p>
+          <p data-i18n="built.pescarec.desc">
+            I led the Android development and built the app from scratch, owning the entire Android
+            side of the project — from the first line of code to production releases. Users manage
+            recreational fishing declarations, licences, authorisations and representation procedures.
+          </p>
+          <ul class="tags"><li data-i18n="tag.publicadmin">Public administration</li><li data-i18n="tag.fishing">Fishing</li><li data-i18n="tag.licensing">Licensing</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.pescarec" target="_blank" rel="noopener" data-i18n="link.play">View on Google Play ↗</a>
+        </div>
+      </article>
+
+      <div class="grid cards">
+        <article class="card reveal">
+          <h3>Smart Guardian</h3>
+          <p data-i18n="app.smartguardian">Personal safety app featuring automated emergency alerts, GPS location sharing and background monitoring.</p>
+          <ul class="tags"><li data-i18n="tag.safety">Safety</li><li>GPS</li><li data-i18n="tag.background">Background services</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.smartguardian" target="_blank" rel="noopener">Google Play ↗</a>
+        </article>
+
+        <article class="card reveal">
+          <h3>Ríos de Luz</h3>
+          <p data-i18n="app.riosdeluz">Tourism app for Valladolid with interactive maps, geolocation, GPS navigation, payments and information about historical monuments.</p>
+          <ul class="tags"><li data-i18n="tag.tourism">Tourism</li><li data-i18n="tag.maps">Maps</li><li data-i18n="tag.payments">Payments</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.tools.riosdeluzva" target="_blank" rel="noopener">Google Play ↗</a>
+        </article>
+
+        <article class="card reveal">
+          <h3>Ayuntamiento de Reinosa</h3>
+          <p data-i18n="app.reinosa">Municipal app providing tourist information, public services and local events.</p>
+          <ul class="tags"><li data-i18n="tag.publicadmin">Public administration</li><li data-i18n="tag.tourism">Tourism</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.reinosa" target="_blank" rel="noopener">Google Play ↗</a>
+        </article>
+
+        <article class="card reveal">
+          <h3>IERP Fichajes</h3>
+          <p data-i18n="app.fichajes">Employee attendance management with real-time clock-in and clock-out.</p>
+          <ul class="tags"><li data-i18n="tag.business">Business</li><li data-i18n="tag.realtime">Real-time</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.ierpfichajes" target="_blank" rel="noopener">Google Play ↗</a>
+        </article>
+
+        <article class="card reveal">
+          <h3>iERP Casa</h3>
+          <p data-i18n="app.casa">App for residents to access community information and reserve shared facilities.</p>
+          <ul class="tags"><li data-i18n="tag.community">Community</li><li data-i18n="tag.bookings">Bookings</li></ul>
+          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.ierphome" target="_blank" rel="noopener">Google Play ↗</a>
+        </article>
+
+        <article class="card reveal">
+          <h3>Valladolid Now</h3>
+          <p data-i18n="app.valladolidnow">Municipal and business-related digital project for the city of Valladolid.</p>
+          <ul class="tags"><li data-i18n="tag.publicadmin">Public administration</li><li data-i18n="tag.business">Business</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTRIBUTIONS -->
+    <section id="contributions" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="contrib.eyebrow">02 — Redesign, features &amp; maintenance</p>
+          <h2 data-i18n="contrib.title">Other TOOOLS apps I've helped evolve</h2>
+          <p class="section-sub" data-i18n="contrib.sub">
+            Redesigns, modernization, new features and ongoing maintenance across sports federations,
+            the iSquad ecosystem, media and streaming products.
+          </p>
+        </div>
+
+        <ol class="downloads reveal">
+          <li><span class="name">FFCV</span><span class="bar" style="--w:100%"></span><span class="num">500K+</span></li>
+          <li><span class="name">RFEBM</span><span class="bar" style="--w:74%"></span><span class="num">100K+</span></li>
+          <li><span class="name">RFET</span><span class="bar" style="--w:37%"></span><span class="num">10K+</span></li>
+          <li><span class="name">iSquad – Montañismo</span><span class="bar" style="--w:37%"></span><span class="num">10K+</span></li>
+          <li><span class="name">Radio Marca Valladolid</span><span class="bar" style="--w:37%"></span><span class="num">10K+</span></li>
+          <li><span class="name">miSquad ID</span><span class="bar" style="--w:37%"></span><span class="num">10K+</span></li>
+          <li><span class="name">iSquad Staff</span><span class="bar" style="--w:31%"></span><span class="num">7K+</span></li>
+          <li><span class="name">Tribuna Grupo</span><span class="bar" style="--w:31%"></span><span class="num">7K+</span></li>
+          <li><span class="name">Sí Puedes TV</span><span class="bar" style="--w:31%"></span><span class="num">7K+</span></li>
+          <li><span class="name">iSquad TV</span><span class="bar" style="--w:29%"></span><span class="num">6K+</span></li>
+          <li><span class="name">FERugby</span><span class="bar" style="--w:29%"></span><span class="num">6K+</span></li>
+          <li><span class="name">FECAZA</span><span class="bar" style="--w:11%"></span><span class="num">2K+</span></li>
+        </ol>
+        <p class="footnote" data-i18n="contrib.note">Downloads on Google Play (bar length on a logarithmic scale). Plus other apps across the iSquad ecosystem, sports federations, tourism, media and public administration.</p>
+      </div>
+    </section>
+
+    <!-- PERSONAL PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="proj.eyebrow">03 — Personal &amp; academic</p>
+        <h2 data-i18n="proj.title">Beyond Android</h2>
+        <p class="section-sub" data-i18n="proj.sub">Full-stack work and experiments with LLMs.</p>
+      </div>
+
+      <div class="grid projects">
+        <article class="card project reveal">
+          <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · 2025</p>
+          <h3 data-i18n="proj.tfg.title">Machinery Inspection Manager</h3>
+          <p data-i18n="proj.tfg.desc">Full-stack app for the Valladolid Defence Sub-Delegation that automates and digitizes audits and inspections of official machinery, with PDF reports and QR codes.</p>
+          <ul class="tags"><li>Flutter</li><li>Supabase</li><li>PDF</li><li>QR</li></ul>
+          <a class="link" href="https://github.com/martajimpac/tfg_publico" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+        </article>
+
+        <article class="card project reveal">
+          <p class="kicker" data-i18n="proj.bloom.kicker">Personal AI project</p>
+          <h3>Bloom</h3>
+          <p data-i18n="proj.bloom.desc">Habit tracking and social challenges app with custom widgets, event management and an AI-powered conversational assistant.</p>
+          <ul class="tags"><li>AI</li><li>LLM</li><li>Chatbot</li></ul>
+          <a class="link" href="https://github.com/martajimpac/habittracker" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+        </article>
+
+        <article class="card project reveal">
+          <p class="kicker" data-i18n="proj.documind.kicker">AI project</p>
+          <h3>DocuMind</h3>
+          <p data-i18n="proj.documind.desc">AI-powered document app exploring document processing and LLM-based functionality.</p>
+          <ul class="tags"><li>AI</li><li>LLM</li><li data-i18n="tag.documents">Documents</li></ul>
+          <a class="link" href="https://github.com/martajimpac/DocuMind" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2 data-i18n="contact.title">Let's build something together.</h2>
+        <p data-i18n="contact.sub">Open to new Android and mobile opportunities. Spanish (native) · English (B2).</p>
+        <a class="contact-mail" href="mailto:martajimpac@gmail.com">martajimpac@gmail.com</a>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="https://www.linkedin.com/in/marta-jimenez-pacheco" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-outline-light" href="https://github.com/martajimpac" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-outline-light" href="marta_jimenez_cv.pdf" target="_blank" rel="noopener" data-i18n="hero.cv">Download CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> Marta Jiménez Pacheco</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
