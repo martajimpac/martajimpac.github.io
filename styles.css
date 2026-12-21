@@ -100,7 +100,8 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 .section-sub { color: var(--muted); margin-top: 14px; font-size: 1.05rem; }
 
 /* SKILLS */
-.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; grid-auto-flow: dense; }
+.skill-wide { grid-column: span 2; }
 .skill { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .skill h3 { font-size: 1.15rem; margin-bottom: 12px; }
 
@@ -203,6 +204,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
   .nav nav { display: none; }
   .lang { margin-left: auto; }
   .skills { grid-template-columns: 1fr; }
+  .skill-wide { grid-column: auto; }
   .cards, .projects { grid-template-columns: 1fr; }
   .minis { grid-template-columns: repeat(2, 1fr); }
   .hero { padding-top: 64px; }
