@@ -28,10 +28,6 @@ const ES = {
   "hero.cv": "Descargar CV",
   "hero.contact": "Contactar",
 
-  "stats.years": "Años de experiencia profesional",
-  "stats.apps": "Apps Android en producción",
-  "stats.downloads": "Descargas acumuladas",
-  "stats.scratch": "Apps creadas desde cero",
 
   "skills.eyebrow": "Herramientas",
   "skills.title": "Habilidades técnicas",
@@ -78,6 +74,7 @@ const ES = {
   "app.reinosa": "App municipal con información turística, servicios públicos y eventos locales.",
   "app.fichajes": "Gestión de asistencia de empleados con fichaje de entrada y salida en tiempo real.",
   "app.casa": "App para que los vecinos consulten información de su comunidad y reserven zonas comunes.",
+  "app.retired": "Retirada de Google Play",
   "app.valladolidnow": "Proyecto digital municipal y empresarial para la ciudad de Valladolid.",
 
   "tag.publicadmin": "Administración pública",
