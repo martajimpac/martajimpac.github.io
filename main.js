@@ -60,8 +60,9 @@ const ES = {
     "Gestión de flujos asíncronos con <strong>Coroutines y Flow</strong>, y tests unitarios, de integración y de UI.",
   "exp.b7":
     "Colaboración con equipos de UX/UI, backend y otros equipos técnicos en análisis de requisitos, diseño de soluciones y nuevas funcionalidades.",
-  "edu.title": "Grado en Ingeniería Informática",
-  "edu.school": "Universidad de Valladolid",
+  "edu.eyebrow": "Formación",
+  "edu.title": "Grado en Ingeniería Informática — Mención en Computación",
+  "edu.school": "Universidad de Valladolid · 2018 — 2025",
 
   "built.eyebrow": "01 — Desde cero",
   "built.title": "Aplicaciones que he desarrollado de principio a fin",

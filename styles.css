@@ -116,6 +116,11 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 .bullets strong { color: var(--ink); font-weight: 600; }
 .muted { color: var(--muted); margin-top: -8px; }
 
+.education { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+.education .eyebrow { margin-bottom: 10px; }
+.education h3 { font-size: 1.5rem; margin-bottom: 14px; }
+.education .muted { margin-top: 0; }
+
 /* FEATURE */
 .feature {
   display: grid; grid-template-columns: 220px 1fr; gap: 40px;
