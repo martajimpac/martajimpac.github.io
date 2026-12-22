@@ -41,6 +41,15 @@ const ES = {
   "exp.g1": "Apps desarrolladas de principio a fin",
   "exp.g2": "Contribuciones a apps en producción",
   "exp.g3": "Responsabilidades técnicas",
+  "exp.g4": "Testing",
+  "exp.t1":
+    "Escribí <strong>tests unitarios de ViewModels</strong> con JUnit y MockK, validando el estado de la interfaz y la lógica de negocio de forma aislada de sus dependencias.",
+  "exp.t2":
+    "Probé <strong>flujos de datos asíncronos</strong> construidos con Coroutines y Flow, usando Turbine para verificar los valores emitidos.",
+  "exp.t3":
+    "Escribí <strong>tests de integración de repositorios</strong> con MockWebServer, validando cómo gestionan las respuestas de la API.",
+  "exp.t4":
+    "Añadí tests automatizados de interfaz con <strong>Espresso</strong>, mejorando la fiabilidad y la mantenibilidad de las apps.",
   "exp.b1":
     "Desarrollé <strong>PescaREC</strong> desde cero como <strong>única desarrolladora Android</strong> y la publiqué en Google Play: una app gubernamental para declaraciones de pesca recreativa, licencias, autorizaciones y representación de usuarios, con <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
   "exp.b9":
@@ -56,8 +65,6 @@ const ES = {
   "exp.b4":
     "Refactoricé apps Android existentes siguiendo <strong>Clean Architecture</strong>, mejorando la separación de responsabilidades, la modularidad y la mantenibilidad y reduciendo el acoplamiento entre capas.",
   "exp.b10": "Apliqué MVVM y MVI, usando <strong>Dagger Hilt</strong> para la inyección de dependencias.",
-  "exp.b7":
-    "Escribí <strong>tests unitarios y de integración</strong> con JUnit, MockK, Turbine y MockWebServer para validar ViewModels, flujos de datos asíncronos y repositorios.",
   "exp.b6":
     "Integré <strong>APIs REST y servicios de Firebase</strong> (Crashlytics, Cloud Messaging, Authentication) para la comunicación con el backend, notificaciones push, autenticación y monitorización.",
   "exp.b11": "Implementé funcionalidades de geolocalización y seguimiento en tiempo real con Google Maps API y osmdroid.",
@@ -131,6 +138,7 @@ const ES = {
   "skills.data": "Persistencia y red",
   "skills.offline": "Offline-first",
   "skills.testing": "Testing y CI",
+  "skills.testing.note": "Tests unitarios y de integración de ViewModels, repositorios y flujos asíncronos.",
   "skills.extra": "Otras tecnologías",
   "skills.tools": "Herramientas:",
   "skills.ai": "Desarrollo asistido por IA con Claude y Cursor, usando Spec-Driven Development",

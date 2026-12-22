@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202612221044" />
+  <link rel="stylesheet" href="styles.css?v=202612221053" />
 </head>
 <body>
   <header class="nav">
@@ -99,11 +99,18 @@
                 <li data-i18n="exp.b3">Built reactive data flows with <strong>Coroutines and Flow</strong> to manage user context and keep data consistent when switching between represented users.</li>
                 <li data-i18n="exp.b4">Refactored existing Android apps following <strong>Clean Architecture</strong>, improving separation of concerns, modularity and maintainability while reducing coupling between layers.</li>
                 <li data-i18n="exp.b10">Applied MVVM and MVI, using <strong>Dagger Hilt</strong> for dependency injection.</li>
-                <li data-i18n="exp.b7">Wrote <strong>unit and integration tests</strong> with JUnit, MockK, Turbine and MockWebServer to validate ViewModels, asynchronous data flows and repository implementations.</li>
                 <li data-i18n="exp.b6">Integrated <strong>REST APIs and Firebase services</strong> (Crashlytics, Cloud Messaging, Authentication) for backend communication, push notifications, authentication and app monitoring.</li>
                 <li data-i18n="exp.b11">Implemented geolocation and real-time tracking features with the Google Maps API and osmdroid.</li>
                 <li data-i18n="exp.b8">Implemented UI features with <strong>Jetpack Compose</strong>, turning design specifications into responsive interfaces that follow Material Design guidelines.</li>
                 <li data-i18n="exp.b12">Worked with GitHub Actions and Bitbucket Pipelines on CI/CD workflows, and collaborated with UX/UI designers and backend developers throughout the development lifecycle.</li>
+              </ul>
+
+              <h4 class="bullets-title" data-i18n="exp.g4">Testing</h4>
+              <ul class="bullets">
+                <li data-i18n="exp.t1">Wrote <strong>unit tests for ViewModels</strong> with JUnit and MockK, validating UI state and business logic in isolation from their dependencies.</li>
+                <li data-i18n="exp.t2">Tested <strong>asynchronous data flows</strong> built with Coroutines and Flow, using Turbine to verify emitted values.</li>
+                <li data-i18n="exp.t3">Wrote <strong>integration tests for repository implementations</strong> with MockWebServer, validating how they handle API responses.</li>
+                <li data-i18n="exp.t4">Added automated UI tests with <strong>Espresso</strong>, improving the reliability and maintainability of the apps.</li>
               </ul>
             </div>
           </article>
@@ -422,6 +429,7 @@
           </div>
           <div class="skill">
             <h3 data-i18n="skills.testing">Testing &amp; CI</h3>
+            <p class="skill-note" data-i18n="skills.testing.note">Unit and integration tests for ViewModels, repositories and asynchronous flows.</p>
             <ul class="tags"><li>JUnit</li><li>MockK</li><li>Espresso</li><li>Turbine</li><li>MockWebServer</li><li>GitHub Actions</li><li>Bitbucket Pipelines</li></ul>
           </div>
           <div class="skill">
@@ -454,6 +462,6 @@
     <p>© <span id="year"></span> Marta Jiménez</p>
   </footer>
 
-  <script src="main.js?v=202612221044"></script>
+  <script src="main.js?v=202612221053"></script>
 </body>
 </html>
