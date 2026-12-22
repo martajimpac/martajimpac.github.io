@@ -66,6 +66,8 @@ const ES = {
   "built.eyebrow": "01 — Desde cero",
   "built.title": "Aplicaciones que he desarrollado de principio a fin",
   "built.sub": "Responsabilidad completa de la parte Android: arquitectura, implementación y publicación en producción.",
+  "built.note":
+    "Las versiones actuales en Google Play pueden incluir cambios realizados por otros desarrolladores después de mi salida de la empresa; esos cambios no son obra mía.",
   "built.lead": "Única desarrolladora Android",
   "built.pescarec.metric": "Más de 50K descargas",
   "built.pescarec.desc":
