@@ -13,13 +13,14 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
   font-family: var(--sans);
   background: var(--bg);
   color: var(--ink);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 a { color: inherit; }
 .container { width: min(1120px, 100% - 48px); margin-inline: auto; }
@@ -209,6 +210,53 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
   .section { padding: 72px 0; }
 }
 
+/* ---------- CONTENT ADDITIONS ---------- */
+.stats { margin-bottom: 24px; }
+.stats dt { color: var(--accent); }
+.stats dd { line-height: 1.4; margin-top: 4px; }
+
+.job-place { color: var(--muted); font-size: .9rem; margin-top: 4px; }
+.bullets-title {
+  font: 600 .78rem var(--sans); letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink); margin: 22px 0 10px;
+}
+.job-body > h3 + .bullets-title { margin-top: 4px; }
+
+.feature .feature-body > p { margin-bottom: 4px; }
+.highlights-title {
+  font: 600 .78rem var(--sans); letter-spacing: .1em; text-transform: uppercase;
+  color: #a5b4fc; margin: 28px 0 14px;
+}
+.highlights {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 22px;
+}
+.highlights > div {
+  background: #22252d; border: 1px solid #30343e; border-radius: 12px; padding: 16px 18px;
+}
+.highlights h5 { font: 600 .95rem var(--sans); color: #fff; margin-bottom: 6px; }
+.feature .highlights p { font-size: .9rem; line-height: 1.5; color: #b9bdc6; }
+
+.card-strong { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+
+.tools-line { margin-top: 24px; color: var(--muted); font-size: .92rem; }
+.tools-line strong { color: var(--ink); }
+
+@media (max-width: 620px) {
+  .highlights { grid-template-columns: 1fr; }
+  .stats dt { font-size: 2rem; }
+  .stats div { padding: 18px; }
+}
+
+/* App icons */
+.app-icon {
+  width: 48px; height: 48px; border-radius: 12px; object-fit: cover; flex-shrink: 0;
+  border: 1px solid var(--line); background: #fff;
+}
+.app-icon--dark { background: var(--ink); object-fit: contain; padding: 6px; border-color: var(--ink); }
+.card.mini .app-icon { width: 40px; height: 40px; border-radius: 10px; margin-bottom: 6px; }
+.feature-title { display: flex; align-items: center; gap: 16px; }
+.app-icon--lg { width: 64px; height: 64px; border-radius: 16px; border: 0; }
+
 /* ---------- MOTION ---------- */
 /* Scroll progress bar */
 .progress {
@@ -263,9 +311,6 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 }
 @keyframes shine { to { background-position: 0 0; } }
 
-/* Logo dot pulse */
-.logo span { display: inline-block; animation: pulse 2.4s ease-in-out infinite; }
-@keyframes pulse { 50% { transform: scale(1.5); } }
 
 /* Buttons: arrow nudge + soft lift */
 .btn { transition: transform .2s ease, box-shadow .2s ease, background .15s ease; }

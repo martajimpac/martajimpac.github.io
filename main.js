@@ -20,58 +20,76 @@ const ES = {
   "nav.experience": "Experiencia",
   "nav.apps": "Apps",
   "nav.projects": "Proyectos",
+  "nav.skills": "Habilidades",
   "nav.contact": "Contacto",
 
-  "hero.eyebrow": "Desarrolladora Android y Mobile · Valladolid, España",
+  "hero.eyebrow": "Desarrolladora Android · Valladolid, España",
   "hero.lead":
-    "Ingeniera Informática con más de 3 años desarrollando apps móviles en producción. He participado en el desarrollo, rediseño y evolución de muchas apps Android de administración pública, deporte, pesca, turismo, streaming, medios y seguridad personal.",
+    "Desarrolladora Android con más de 3 años de experiencia profesional desarrollando y manteniendo apps en producción con Kotlin. He desarrollado apps de principio a fin como única desarrolladora Android y he contribuido a apps con cientos de miles de usuarios. Me centro en una arquitectura limpia, datos offline-first y código fiable y bien probado.",
   "hero.contact": "Contactar",
 
+  "stats.years": "años de desarrollo Android profesional",
+  "stats.pescarec": "descargas de PescaREC, desarrollada desde cero",
+  "stats.crashfree.n": "99,98%",
+  "stats.crashfree": "de usuarios sin fallos en PescaREC",
+  "stats.ffcv": "descargas de FFCV, la app más grande en la que he trabajado",
 
-  "skills.eyebrow": "Herramientas",
-  "skills.title": "Habilidades técnicas",
-
-  "skills.lang": "Lenguajes y multiplataforma",
-  "skills.android": "Android",
-  "skills.arch": "Arquitectura y asincronía",
-  "skills.backend": "Backend y cloud",
-  "skills.testing": "Testing y calidad",
-  "skills.tools": "Herramientas e IA",
   "exp.eyebrow": "Experiencia",
-  "exp.title": "Dónde he trabajado",
+  "exp.title": "Experiencia profesional",
   "exp.date": "Mar 2023 — May 2026",
-  "exp.role": "Desarrolladora Android · TOOOLS",
+  "exp.role": "Desarrolladora Android",
+  "exp.g1": "Apps desarrolladas de principio a fin",
+  "exp.g2": "Contribuciones a apps en producción",
+  "exp.g3": "Responsabilidades técnicas",
   "exp.b1":
-    "Desarrollé <strong>PescaREC desde cero</strong> y la publiqué yo sola en Google Play: una app gubernamental para declaraciones de pesca, autorizaciones y representación de usuarios, que alcanza <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
+    "Desarrollé <strong>PescaREC</strong> desde cero como <strong>única desarrolladora Android</strong> y la publiqué en Google Play: una app gubernamental para declaraciones de pesca recreativa, licencias, autorizaciones y representación de usuarios, con <strong>más de 50K descargas</strong> y un <strong>99,98% de usuarios sin fallos</strong>.",
+  "exp.b9":
+    "Desarrollé otras apps de principio a fin, como <strong>Smart Guardian</strong> (seguridad personal), Ríos de Luz (turismo), Ayuntamiento de Reinosa, IERP Fichajes, iERP Casa y Valladolid Now.",
   "exp.apps":
-    "Participé en rediseños, nuevas funcionalidades y mantenimiento de otras apps con gran volumen de usuarios como <strong>FFCV (más de 500K descargas)</strong>, <strong>RFEBM (más de 100K)</strong>, RFET, iSquad, Radio Marca Valladolid y FERugby.",
+    "Participé en rediseños, nuevas funcionalidades y mantenimiento de apps en producción como <strong>FFCV (más de 500K descargas)</strong>, <strong>RFEBM (más de 100K)</strong>, RFET, iSquad, Radio Marca Valladolid y FERugby.",
+  "exp.b5":
+    "Desarrollé y mantuve <strong>apps para Android TV y Fire TV</strong> con Kotlin, Leanback y ExoPlayer/Media3, integrando streaming en directo y fuentes de contenido como HLS y YouTube.",
   "exp.b2":
     "Diseñé e implementé <strong>funcionalidades offline-first</strong> con Room, para que los usuarios consulten documentos guardados en local y gestionen borradores de informes sin conexión a internet.",
   "exp.b3":
-    "Construí flujos de datos reactivos para gestionar el contexto del usuario y mantener la consistencia de los datos al cambiar entre usuarios representados.",
+    "Construí flujos de datos reactivos con <strong>Coroutines y Flow</strong> para gestionar el contexto del usuario y mantener la consistencia de los datos al cambiar entre usuarios representados.",
   "exp.b4":
     "Refactoricé apps Android existentes siguiendo <strong>Clean Architecture</strong>, mejorando la separación de responsabilidades, la modularidad y la mantenibilidad y reduciendo el acoplamiento entre capas.",
-  "exp.b5":
-    "Desarrollé y mantuve <strong>apps para Android TV y Fire TV</strong> con Kotlin, Leanback y ExoPlayer/Media3, integrando streaming en directo y fuentes de contenido como HLS y YouTube.",
+  "exp.b10": "Apliqué MVVM y MVI, usando <strong>Dagger Hilt</strong> para la inyección de dependencias.",
+  "exp.b7":
+    "Escribí <strong>tests unitarios y de integración</strong> con JUnit, MockK, Turbine y MockWebServer para validar ViewModels, flujos de datos asíncronos y repositorios.",
   "exp.b6":
     "Integré <strong>APIs REST y servicios de Firebase</strong> (Crashlytics, Cloud Messaging, Authentication) para la comunicación con el backend, notificaciones push, autenticación y monitorización.",
-  "exp.b7":
-    "Escribí tests unitarios y de integración con JUnit, MockK, Turbine y MockWebServer para validar ViewModels, flujos de datos asíncronos y repositorios.",
+  "exp.b11": "Implementé funcionalidades de geolocalización y seguimiento en tiempo real con Google Maps API y osmdroid.",
   "exp.b8":
-    "Implementé interfaces con <strong>Jetpack Compose</strong>, trasladando especificaciones de diseño a interfaces adaptables siguiendo las guías de Material Design.",
+    "Implementé interfaces con <strong>Jetpack Compose</strong>, trasladando especificaciones de diseño a interfaces adaptables que siguen las guías de Material Design.",
+  "exp.b12":
+    "Trabajé con GitHub Actions y Bitbucket Pipelines en flujos de CI/CD y colaboré con diseñadores UX/UI y desarrolladores backend durante todo el ciclo de desarrollo.",
+
   "edu.eyebrow": "Formación",
   "edu.title": "Grado en Ingeniería Informática — Mención en Computación",
   "edu.school": "Universidad de Valladolid · 2018 — 2025",
 
-  "built.eyebrow": "01 — Desde cero",
-  "built.title": "Aplicaciones que he desarrollado de principio a fin",
+  "built.eyebrow": "01 — Profesional · Desde cero",
+  "built.title": "Apps que he desarrollado de principio a fin",
   "built.sub": "Responsabilidad completa de la parte Android: arquitectura, implementación y publicación en producción.",
+  "built.lead": "Única desarrolladora Android",
+  "built.pescarec.metric": "Más de 50K descargas · 99,98% de usuarios sin fallos",
+  "built.pescarec.desc":
+    "App gubernamental en la que los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación. Como única desarrolladora Android, la construí desde cero y asumí toda la parte Android, desde la primera línea de código hasta las versiones en producción y su publicación en Google Play.",
+  "built.hl.title": "Aspectos técnicos",
+  "built.hl1.t": "Datos offline-first",
+  "built.hl1.d": "Room es la fuente de verdad local, así que los usuarios pueden consultar documentos guardados y gestionar borradores de informes sin conexión a internet.",
+  "built.hl2.t": "Estado reactivo",
+  "built.hl2.d": "Gestión reactiva del estado con Coroutines y Kotlin Flow, manteniendo la consistencia de los datos al cambiar entre usuarios representados.",
+  "built.hl3.t": "Sincronización en segundo plano",
+  "built.hl3.d": "Sincronización en segundo plano de los datos de la app con WorkManager.",
+  "built.hl4.t": "Fiabilidad en producción",
+  "built.hl4.d": "Corrección de errores en producción y mejoras de fiabilidad, con un 99,98% de usuarios sin fallos.",
+  "built.sg.kicker": "De principio a fin",
   "built.note":
     "Las versiones actuales en Google Play pueden incluir cambios realizados por otros desarrolladores después de mi salida de la empresa; esos cambios no son obra mía.",
-  "built.lead": "Única desarrolladora Android",
-  "built.pescarec.metric": "Más de 50K descargas",
-  "built.pescarec.desc":
-    "Como única desarrolladora Android, construí la app desde cero, asumiendo toda la parte Android del proyecto: desde la primera línea de código hasta las versiones en producción y su publicación en Google Play. Es una app gubernamental en la que los usuarios gestionan declaraciones de pesca recreativa, licencias, autorizaciones y trámites de representación.",
+
   "app.smartguardian":
     "App de seguridad personal con alertas de emergencia automáticas, envío de ubicación GPS y monitorización en segundo plano.",
   "app.riosdeluz":
@@ -80,17 +98,49 @@ const ES = {
   "app.fichajes": "Gestión de asistencia de empleados con fichaje de entrada y salida en tiempo real.",
   "app.casa": "App para que los vecinos consulten información de su comunidad y reserven zonas comunes.",
   "app.retired": "Retirada de Google Play",
-  "app.valladolidnow": "App del Ayuntamiento de Valladolid que muestra ayudas y prestaciones públicas personalizadas según el perfil de cada usuario, como la edad o el sexo.",
+  "app.valladolidnow":
+    "App del Ayuntamiento de Valladolid que muestra ayudas y prestaciones públicas personalizadas según el perfil de cada usuario, como la edad o el sexo.",
 
+  "contrib.eyebrow": "02 — Profesional · Contribuciones",
+  "contrib.title": "Otras apps de TOOOLS en las que he trabajado",
+  "contrib.sub":
+    "Rediseños, modernización, nuevas funcionalidades y mantenimiento continuo en federaciones deportivas, el ecosistema iSquad, medios y plataformas de streaming.",
   "contrib.downloads": "descargas",
+  "contrib.note":
+    "Cifras de descargas de Google Play. También he trabajado en otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
+
+  "proj.eyebrow": "03 — Personales y académicos",
+  "proj.title": "Proyectos personales y académicos",
+  "proj.sub": "Desarrollados fuera de mi trabajo profesional: apps Android nativas y mi Trabajo Fin de Grado.",
+  "proj.bloom.kicker": "Proyecto personal · Android",
+  "proj.bloom.desc":
+    "App Android nativa de seguimiento de hábitos con rachas, retos sociales con amigos, widgets para la pantalla de inicio, recordatorios programados y un asistente de chat con IA que da recomendaciones personalizadas a partir de las estadísticas semanales del usuario.",
+  "proj.documind.kicker": "Proyecto personal · Android",
+  "proj.documind.desc":
+    "App Android en la que los usuarios suben documentos y hacen preguntas sobre su contenido, usando generación aumentada por recuperación (RAG) para encontrar las respuestas en sus propios archivos.",
+  "proj.tfg.kicker": "Trabajo Fin de Grado · 2025",
+  "proj.tfg.title": "Gestor de inspecciones de maquinaria",
+  "proj.tfg.desc":
+    "App full-stack para la Subdelegación de Defensa de Valladolid que digitaliza las inspecciones de seguridad de maquinaria, con checklists guiados, informes PDF generados automáticamente y un código QR único para cada inspección.",
+
+  "skills.eyebrow": "Herramientas",
+  "skills.title": "Habilidades técnicas",
+  "skills.android": "Android",
+  "skills.ui": "Interfaz",
+  "skills.arch": "Arquitectura y concurrencia",
+  "skills.data": "Persistencia y red",
+  "skills.offline": "Offline-first",
+  "skills.testing": "Testing y CI",
+  "skills.extra": "Otras tecnologías",
+  "skills.tools": "Herramientas:",
+  "skills.ai": "Desarrollo asistido por IA con Claude y Cursor, usando Spec-Driven Development",
+
   "tag.sports": "Deporte",
   "tag.media": "Medios",
   "tag.streaming": "Streaming",
   "tag.grants": "Ayudas públicas",
   "tag.personalisation": "Personalización",
   "tag.publicadmin": "Administración pública",
-  "tag.fishing": "Pesca",
-  "tag.licensing": "Licencias",
   "tag.safety": "Seguridad",
   "tag.background": "Servicios en segundo plano",
   "tag.tourism": "Turismo",
@@ -100,32 +150,11 @@ const ES = {
   "tag.realtime": "Tiempo real",
   "tag.community": "Comunidad",
   "tag.bookings": "Reservas",
-  "tag.documents": "Documentos",
   "link.play": "Ver en Google Play ↗",
   "link.github": "Ver en GitHub ↗",
 
-  "contrib.eyebrow": "02 — Rediseño, funcionalidades y mantenimiento",
-  "contrib.title": "Otras apps de TOOOLS en las que he trabajado",
-  "contrib.sub":
-    "Rediseños, modernización, nuevas funcionalidades y mantenimiento continuo en federaciones deportivas, el ecosistema iSquad, medios y plataformas de streaming.",
-  "contrib.note":
-    "Descargas en Google Play. Además de otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
-
-  "proj.eyebrow": "03 — Personales y académicos",
-  "proj.title": "Más allá de Android",
-  "proj.sub": "Desarrollo full-stack y experimentos con LLMs.",
-  "proj.tfg.kicker": "Trabajo Fin de Grado · 2025",
-  "proj.tfg.title": "Gestor de inspecciones de maquinaria",
-  "proj.tfg.desc":
-    "App full-stack para la Subdelegación de Defensa de Valladolid que automatiza y digitaliza auditorías e inspecciones de maquinaria oficial, con informes PDF y códigos QR.",
-  "proj.bloom.kicker": "Proyecto personal de IA",
-  "proj.bloom.desc":
-    "App de seguimiento de hábitos y retos sociales con widgets personalizados, gestión de eventos y un asistente conversacional con IA.",
-  "proj.documind.kicker": "Proyecto de IA",
-  "proj.documind.desc": "App de documentos con IA que explora el procesamiento de documentos y funcionalidades basadas en LLMs.",
-
-  "contact.title": "Construyamos algo juntos.",
-  "contact.sub": "Abierta a nuevas oportunidades en Android y desarrollo móvil. Español (nativo) · Inglés (C1).",
+  "contact.title": "Hablemos.",
+  "contact.sub": "Abierta a nuevas oportunidades como desarrolladora Android. Español (nativo) · Inglés (C1).",
 };
 
 const i18nEls = document.querySelectorAll("[data-i18n]");
