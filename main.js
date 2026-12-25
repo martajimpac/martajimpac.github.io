@@ -18,7 +18,7 @@ document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
    English text lives in the HTML; Spanish translations live here. */
 const ES = {
   "nav.experience": "Experiencia",
-  "nav.apps": "Apps",
+  "nav.apps": "Apps profesionales",
   "nav.projects": "Proyectos",
   "nav.skills": "Habilidades",
   "nav.contact": "Contacto",
@@ -77,7 +77,7 @@ const ES = {
   "edu.title": "Grado en Ingeniería Informática — Mención en Computación",
   "edu.school": "Universidad de Valladolid · 2018 — 2025",
 
-  "built.eyebrow": "01 — Profesional · Desde cero",
+  "built.eyebrow": "Profesional · Desde cero",
   "built.title": "Apps que he desarrollado de principio a fin",
   "built.sub": "Responsabilidad completa de la parte Android: arquitectura, implementación y publicación en producción.",
   "built.lead": "Única desarrolladora Android",
@@ -100,7 +100,7 @@ const ES = {
   "app.smartguardian":
     "App de seguridad personal con alertas de emergencia automáticas, envío de ubicación GPS y monitorización en segundo plano.",
   "app.riosdeluz":
-    "App turística de Valladolid con mapas interactivos, geolocalización, navegación GPS, pagos e información sobre monumentos históricos.",
+    "App oficial de la ruta Ríos de Luz de Valladolid. Permite descubrir los edificios de la ruta y consultar información sobre ellos, pagar desde el móvil para iluminarlos y ver en el mapa la ruta para llegar a cada uno, al estilo de Google Maps.",
   "app.reinosa": "App municipal con información turística, servicios públicos y eventos locales.",
   "app.fichajes": "Gestión de asistencia de empleados con fichaje de entrada y salida en tiempo real.",
   "app.casa": "App para que los vecinos consulten información de su comunidad y reserven zonas comunes.",
@@ -108,7 +108,7 @@ const ES = {
   "app.valladolidnow":
     "App del Ayuntamiento de Valladolid que muestra ayudas y prestaciones públicas personalizadas según el perfil de cada usuario, como la edad o el sexo.",
 
-  "contrib.eyebrow": "02 — Profesional · Contribuciones",
+  "contrib.eyebrow": "Profesional · Contribuciones",
   "contrib.title": "Otras apps de TOOOLS en las que he trabajado",
   "contrib.sub":
     "Rediseños, modernización, nuevas funcionalidades y mantenimiento continuo en federaciones deportivas, el ecosistema iSquad, medios y plataformas de streaming.",
@@ -116,7 +116,7 @@ const ES = {
   "contrib.note":
     "Cifras de descargas de Google Play. También he trabajado en otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
 
-  "proj.eyebrow": "03 — Personales y académicos",
+  "proj.eyebrow": "Personales y académicos",
   "proj.title": "Proyectos personales y académicos",
   "proj.sub": "Desarrollados fuera de mi trabajo profesional: apps Android nativas y mi Trabajo Fin de Grado.",
   "proj.bloom.kicker": "Proyecto personal · Android",
@@ -124,7 +124,7 @@ const ES = {
     "App Android nativa de seguimiento de hábitos con rachas, retos sociales con amigos, widgets para la pantalla de inicio, recordatorios programados y un asistente de chat con IA que da recomendaciones personalizadas a partir de las estadísticas semanales del usuario.",
   "proj.documind.kicker": "Proyecto personal · Android",
   "proj.documind.desc":
-    "App Android en la que los usuarios suben documentos y hacen preguntas sobre su contenido, usando generación aumentada por recuperación (RAG) para encontrar las respuestas en sus propios archivos.",
+    "App que convierte tus PDF en cuadernos con los que puedes conversar. Usa generación aumentada por recuperación (RAG) para responder solo a partir de los documentos del usuario, citando la fuente y la página de cada respuesta. Desarrollo el proyecto completo: la app en Kotlin Multiplatform, el backend en FastAPI y la búsqueda vectorial. En desarrollo activo.",
   "proj.tfg.kicker": "Trabajo Fin de Grado · 2025",
   "proj.tfg.title": "Gestor de inspecciones de maquinaria",
   "proj.tfg.desc":
@@ -184,6 +184,32 @@ toggle.addEventListener("click", () => setLang(document.documentElement.lang ===
 
 const saved = localStorage.getItem("lang");
 setLang(saved || (navigator.language.toLowerCase().startsWith("es") ? "es" : "en"));
+
+/* ---------- Tabs ----------
+   The nav shows one group of sections at a time. Without JavaScript every section stays visible. */
+const panels = document.querySelectorAll("[data-tab]");
+const tabLinks = document.querySelectorAll(".nav nav a");
+
+function showTab(tab) {
+  panels.forEach((el) => (el.hidden = el.dataset.tab !== tab));
+  tabLinks.forEach((a) => {
+    if (a.hash === `#${tab}`) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
+  });
+}
+
+function openHash() {
+  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (!target) return;
+  if (target.dataset.tab) showTab(target.dataset.tab);
+  target.scrollIntoView();
+}
+
+showTab("projects");
+openHash();
+addEventListener("hashchange", openHash);
+// Clicking the link of the current hash fires no hashchange
+tabLinks.forEach((a) => a.addEventListener("click", () => a.hash === location.hash && openHash()));
 
 /* ---------- Motion extras ---------- */
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

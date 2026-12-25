@@ -12,16 +12,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202612221053" />
+  <link rel="stylesheet" href="styles.css?v=202612251624" />
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
       <a href="#top" class="logo">marta<span>.</span></a>
-      <nav>
-        <a href="#experience" data-i18n="nav.experience">Experience</a>
-        <a href="#built" data-i18n="nav.apps">Apps</a>
+      <nav aria-label="Sections">
         <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#built" data-i18n="nav.apps">Professional apps</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -42,8 +42,8 @@
           offline-first data and reliable, well-tested code.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="cv_marta_jimenez_en.pdf?v=202612221101" target="_blank" rel="noopener" hreflang="en">CV English ↓</a>
-          <a class="btn btn-primary" href="cv_marta_jimenez_es.pdf?v=202612221055" target="_blank" rel="noopener" hreflang="es">CV Español ↓</a>
+          <a class="btn btn-primary" href="cv_marta_jimenez_en.pdf?v=202612251621" target="_blank" rel="noopener" hreflang="en">CV English ↓</a>
+          <a class="btn btn-primary" href="cv_marta_jimenez_es.pdf?v=202612251621" target="_blank" rel="noopener" hreflang="es">CV Español ↓</a>
           <a class="btn btn-ghost" href="#contact" data-i18n="hero.contact">Get in touch</a>
         </div>
         <div class="socials">
@@ -65,8 +65,79 @@
       </dl>
     </section>
 
+    <!-- PERSONAL PROJECTS -->
+    <section id="projects" data-tab="projects" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="proj.eyebrow">Personal &amp; academic</p>
+        <h2 data-i18n="proj.title">Personal and academic projects</h2>
+        <p class="section-sub" data-i18n="proj.sub">Built outside my professional work: native Android apps and my bachelor's thesis.</p>
+      </div>
+
+      <div class="showcases">
+        <article class="showcase showcase--bloom reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/bloom.png" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="proj.bloom.kicker">Personal project · Android</p>
+                <h3>Bloom</h3>
+              </div>
+            </div>
+            <p data-i18n="proj.bloom.desc">Native Android habit-tracking app with streaks, social challenges with friends, home-screen widgets, scheduled reminders and an AI chat assistant that gives personalised insights from the user's weekly habit statistics.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Hilt</li><li>Glance</li><li>Supabase</li><li>AWS Serverless</li><li>LLM</li></ul>
+            <a class="btn btn-primary" href="https://github.com/martajimpac/habittracker" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+          </div>
+          <div class="shots">
+            <img src="assets/projects/bloom-home.webp" alt="Bloom: today's habits" width="540" height="1200" loading="lazy" />
+            <img src="assets/projects/bloom-stats.webp" alt="Bloom: activity statistics" width="540" height="1200" loading="lazy" />
+            <img src="assets/projects/bloom-habit.webp" alt="Bloom: habit detail with completion rate" width="540" height="1200" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="showcase showcase--documind reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/documind.svg" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="proj.documind.kicker">Personal project · Android</p>
+                <h3>DocuMind</h3>
+              </div>
+            </div>
+            <p data-i18n="proj.documind.desc">App that turns your PDFs into notebooks you can chat with. It uses retrieval-augmented generation (RAG) to answer only from the user's own documents, citing the source and page of each answer. I am building the whole project: the Kotlin Multiplatform app, the FastAPI backend and the vector search. In active development.</p>
+            <ul class="tags"><li>Kotlin Multiplatform</li><li>Compose</li><li>Koin</li><li>RAG</li><li>LLM</li><li>FastAPI</li><li>Supabase</li><li>pgvector</li></ul>
+            <a class="btn btn-primary" href="https://github.com/martajimpac/DocuMind" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+          </div>
+          <div class="shots">
+            <img src="assets/projects/documind-library.webp" alt="DocuMind: notebook library" width="540" height="1200" loading="lazy" />
+            <img src="assets/projects/documind-chat.webp" alt="DocuMind: chat answer with citations" width="540" height="1200" loading="lazy" />
+            <img src="assets/projects/documind-citation.webp" alt="DocuMind: original passage cited in an answer" width="540" height="1200" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="showcase showcase--tfg reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/tfg.svg" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · 2025</p>
+                <h3 data-i18n="proj.tfg.title">Machinery Inspection Manager</h3>
+              </div>
+            </div>
+            <p data-i18n="proj.tfg.desc">Full-stack app for the Valladolid Defence Sub-Delegation that digitises machinery safety inspections, with guided checklists, automatically generated PDF reports and a unique QR code for each inspection.</p>
+            <ul class="tags"><li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL</li><li>Clean Architecture</li><li>PDF</li><li>QR</li></ul>
+            <a class="btn btn-primary" href="https://github.com/martajimpac/tfg_publico" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+          </div>
+          <div class="shots">
+            <img src="assets/projects/tfg-detail.webp" alt="Inspection summary" width="266" height="590" loading="lazy" />
+            <img src="assets/projects/tfg-qr.webp" alt="QR code of an inspection" width="235" height="521" loading="lazy" />
+            <img src="assets/projects/tfg-pdf.webp" alt="Generated PDF report" width="269" height="597" loading="lazy" />
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- EXPERIENCE -->
-    <section id="experience" class="section section-alt">
+    <section id="experience" data-tab="experience" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow" data-i18n="exp.eyebrow">Experience</p>
@@ -125,9 +196,9 @@
     </section>
 
     <!-- BUILT FROM SCRATCH -->
-    <section id="built" class="section container">
+    <section id="built" data-tab="built" class="section container">
       <div class="section-head">
-        <p class="eyebrow" data-i18n="built.eyebrow">01 — Professional · Built from scratch</p>
+        <p class="eyebrow" data-i18n="built.eyebrow">Professional · Built from scratch</p>
         <h2 data-i18n="built.title">Apps I developed end to end</h2>
         <p class="section-sub" data-i18n="built.sub">Full ownership of the Android side: architecture, implementation and production releases.</p>
       </div>
@@ -182,7 +253,7 @@
         <article class="card reveal">
           <img class="app-icon" src="assets/icons/com.tools.riosdeluzva.png" alt="" width="48" height="48" loading="lazy" />
           <h3>Ríos de Luz</h3>
-          <p data-i18n="app.riosdeluz">Tourism app for Valladolid with interactive maps, geolocation, GPS navigation, payments and information about historical monuments.</p>
+          <p data-i18n="app.riosdeluz">Official app for Valladolid's Ríos de Luz route. Users can explore the buildings along the route and read about them, pay from their phone to light them up, and follow the route to each one on a map, much like in Google Maps.</p>
           <ul class="tags"><li data-i18n="tag.tourism">Tourism</li><li data-i18n="tag.maps">Maps</li><li data-i18n="tag.payments">Payments</li></ul>
           <a class="link" href="https://play.google.com/store/apps/details?id=com.tools.riosdeluzva" target="_blank" rel="noopener">Google Play ↗</a>
         </article>
@@ -223,10 +294,10 @@
     </section>
 
     <!-- CONTRIBUTIONS -->
-    <section id="contributions" class="section section-alt">
+    <section id="contributions" data-tab="built" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow" data-i18n="contrib.eyebrow">02 — Professional · Contributions</p>
+          <p class="eyebrow" data-i18n="contrib.eyebrow">Professional · Contributions</p>
           <h2 data-i18n="contrib.title">Other TOOOLS apps I contributed to</h2>
           <p class="section-sub" data-i18n="contrib.sub">
             Redesigns, modernisation, new features and ongoing maintenance across sports federations,
@@ -368,43 +439,8 @@
       </div>
     </section>
 
-    <!-- PERSONAL PROJECTS -->
-    <section id="projects" class="section container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="proj.eyebrow">03 — Personal &amp; academic</p>
-        <h2 data-i18n="proj.title">Personal and academic projects</h2>
-        <p class="section-sub" data-i18n="proj.sub">Built outside my professional work: native Android apps and my bachelor's thesis.</p>
-      </div>
-
-      <div class="grid projects">
-        <article class="card project reveal">
-          <p class="kicker" data-i18n="proj.bloom.kicker">Personal project · Android</p>
-          <h3>Bloom</h3>
-          <p data-i18n="proj.bloom.desc">Native Android habit-tracking app with streaks, social challenges with friends, home-screen widgets, scheduled reminders and an AI chat assistant that gives personalised insights from the user's weekly habit statistics.</p>
-          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Hilt</li><li>Glance</li><li>Supabase</li><li>AWS Serverless</li><li>LLM</li></ul>
-          <a class="link" href="https://github.com/martajimpac/habittracker" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
-        </article>
-
-        <article class="card project reveal">
-          <p class="kicker" data-i18n="proj.documind.kicker">Personal project · Android</p>
-          <h3>DocuMind</h3>
-          <p data-i18n="proj.documind.desc">Android app where users upload documents and ask questions about their contents, using retrieval-augmented generation (RAG) to find the answers in their own files.</p>
-          <ul class="tags"><li>Kotlin</li><li>Compose</li><li>RAG</li><li>LLM</li><li>Supabase</li><li>Koin</li></ul>
-          <a class="link" href="https://github.com/martajimpac/DocuMind" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
-        </article>
-
-        <article class="card project reveal">
-          <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · 2025</p>
-          <h3 data-i18n="proj.tfg.title">Machinery Inspection Manager</h3>
-          <p data-i18n="proj.tfg.desc">Full-stack app for the Valladolid Defence Sub-Delegation that digitises machinery safety inspections, with guided checklists, automatically generated PDF reports and a unique QR code for each inspection.</p>
-          <ul class="tags"><li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL</li><li>Clean Architecture</li><li>PDF</li><li>QR</li></ul>
-          <a class="link" href="https://github.com/martajimpac/tfg_publico" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
-        </article>
-      </div>
-    </section>
-
     <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" data-tab="skills" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow" data-i18n="skills.eyebrow">Toolbox</p>
@@ -451,8 +487,8 @@
         <div class="hero-cta">
           <a class="btn btn-light" href="https://www.linkedin.com/in/marta-jimenez-pacheco" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn btn-outline-light" href="https://github.com/martajimpac" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn btn-outline-light" href="cv_marta_jimenez_en.pdf?v=202612221101" target="_blank" rel="noopener" hreflang="en">CV English ↓</a>
-          <a class="btn btn-outline-light" href="cv_marta_jimenez_es.pdf?v=202612221055" target="_blank" rel="noopener" hreflang="es">CV Español ↓</a>
+          <a class="btn btn-outline-light" href="cv_marta_jimenez_en.pdf?v=202612251621" target="_blank" rel="noopener" hreflang="en">CV English ↓</a>
+          <a class="btn btn-outline-light" href="cv_marta_jimenez_es.pdf?v=202612251621" target="_blank" rel="noopener" hreflang="es">CV Español ↓</a>
         </div>
       </div>
     </section>
@@ -462,6 +498,6 @@
     <p>© <span id="year"></span> Marta Jiménez</p>
   </footer>
 
-  <script src="main.js?v=202612221053"></script>
+  <script src="main.js?v=202612251624"></script>
 </body>
 </html>
