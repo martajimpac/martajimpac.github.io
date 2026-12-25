@@ -96,12 +96,12 @@ const ES = {
   "built.jump": "Ver también otras apps en las que he participado, como FFCV y RFEBM ↓",
   "shot.rl.home": "Inicio",
   "shot.rl.map": "Mapa de edificios",
-  "shot.rl.pay": "Pago para iluminar un edificio (pantalla recreada)",
+  "shot.rl.building": "Ficha del edificio, con la opción de iluminarlo",
   "built.note":
     "Las versiones actuales en Google Play pueden incluir cambios realizados por otros desarrolladores después de mi salida de la empresa; esos cambios no son obra mía.",
 
   "app.smartguardian":
-    "App de seguridad personal con alertas de emergencia automáticas, envío de ubicación GPS y monitorización en segundo plano.",
+    "App de seguridad personal con cuenta atrás, alertas de emergencia automáticas y envío de la ubicación GPS. Mantiene el seguimiento de la ubicación en segundo plano, incluso con la app cerrada.",
   "app.riosdeluz":
     "App oficial de la ruta Ríos de Luz de Valladolid. Permite descubrir los edificios de la ruta y consultar información sobre ellos, pagar desde el móvil para iluminarlos y ver en el mapa la ruta para llegar a cada uno, al estilo de Google Maps.",
   "app.reinosa": "App municipal con información turística, servicios públicos y eventos locales.",
@@ -118,8 +118,6 @@ const ES = {
   "contrib.downloads": "descargas",
   "contrib.note":
     "Cifras de descargas de Google Play. También he trabajado en otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
-  "contrib.left":
-    "Trabajé en estas apps hasta mayo de 2026, cuando dejé TOOOLS. Otros desarrolladores pueden haber seguido actualizándolas, así que las últimas versiones de Google Play pueden incluir cambios que no son obra mía.",
 
   "proj.eyebrow": "Personales y académicos",
   "proj.title": "Proyectos personales",
