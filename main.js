@@ -19,12 +19,13 @@ document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 const ES = {
   "nav.experience": "Experiencia",
   "nav.apps": "Apps profesionales",
-  "nav.projects": "Proyectos",
+  "nav.contrib": "Colaboraciones",
+  "nav.projects": "Proyectos personales",
   "nav.skills": "Habilidades",
 
   "hero.eyebrow": "Desarrolladora Android · Valladolid, España",
   "hero.lead":
-    "Desarrolladora Android con más de 3 años de experiencia profesional desarrollando y manteniendo apps en producción con Kotlin. He desarrollado apps de principio a fin como única desarrolladora Android y he contribuido a apps con cientos de miles de usuarios. Me centro en una arquitectura limpia, datos offline-first y código fiable y bien probado.",
+    "Graduada en Ingeniería Informática y desarrolladora Android con más de 3 años de experiencia profesional desarrollando y manteniendo apps en producción con Kotlin. He desarrollado apps de principio a fin como única desarrolladora Android y he contribuido a apps con cientos de miles de usuarios. Me centro en una arquitectura limpia, datos offline-first y código fiable y bien probado.",
   "hero.contact": "Contactar",
 
   "stats.years": "años de desarrollo Android profesional",
@@ -93,6 +94,10 @@ const ES = {
   "built.hl4.t": "Fiabilidad en producción",
   "built.hl4.d": "Corrección de errores en producción y mejoras de fiabilidad, con un 99,98% de usuarios sin fallos.",
   "built.sg.kicker": "De principio a fin",
+  "built.more": "Más apps desarrolladas de principio a fin",
+  "shot.rl.home": "Inicio",
+  "shot.rl.map": "Mapa de edificios",
+  "shot.rl.pay": "Pago para iluminar un edificio (pantalla recreada)",
   "built.note":
     "Las versiones actuales en Google Play pueden incluir cambios realizados por otros desarrolladores después de mi salida de la empresa; esos cambios no son obra mía.",
 
@@ -116,7 +121,7 @@ const ES = {
     "Cifras de descargas de Google Play. También he trabajado en otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
 
   "proj.eyebrow": "Personales y académicos",
-  "proj.title": "Proyectos personales y académicos",
+  "proj.title": "Proyectos personales",
   "proj.sub": "Desarrollados fuera de mi trabajo profesional: apps Android nativas y mi Trabajo Fin de Grado.",
   "proj.bloom.kicker": "Proyecto personal · Android",
   "proj.bloom.desc":
@@ -158,6 +163,7 @@ const ES = {
   "tag.community": "Comunidad",
   "tag.bookings": "Reservas",
   "link.play": "Ver en Google Play ↗",
+  "link.video": "▶ Ver el vídeo",
   "link.github": "Ver en GitHub ↗",
 
   "contact.title": "Hablemos.",
@@ -192,8 +198,11 @@ const tabLinks = document.querySelectorAll(".tabs a");
 function showTab(tab) {
   panels.forEach((el) => (el.hidden = el.dataset.tab !== tab));
   tabLinks.forEach((a) => {
-    if (a.hash === `#${tab}`) a.setAttribute("aria-current", "true");
-    else a.removeAttribute("aria-current");
+    if (a.hash === `#${tab}`) {
+      a.setAttribute("aria-current", "true");
+      // On small screens the bar scrolls sideways: keep the active tab in view
+      a.parentElement.scrollLeft = a.offsetLeft - 24;
+    } else a.removeAttribute("aria-current");
   });
 }
 

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202612251748" />
+  <link rel="stylesheet" href="styles.css?v=20261225192035" />
 </head>
 <body>
   <header class="nav">
@@ -29,7 +29,7 @@
         <p class="eyebrow" data-i18n="hero.eyebrow">Android Developer · Valladolid, Spain</p>
         <h1>Marta Jiménez</h1>
         <p class="lead" data-i18n="hero.lead">
-          Android Developer with 3+ years of professional experience building and maintaining
+          Computer Engineering graduate and Android Developer with 3+ years of professional experience building and maintaining
           production apps in Kotlin. I have developed apps end to end as the sole Android developer
           and contributed to apps with hundreds of thousands of users. I focus on clean architecture,
           offline-first data and reliable, well-tested code.
@@ -61,8 +61,9 @@
     <!-- TABS -->
     <div class="tabs">
       <nav class="container" aria-label="Sections">
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#projects" data-i18n="nav.projects">Personal projects</a>
         <a href="#built" data-i18n="nav.apps">Professional apps</a>
+        <a href="#contributions" data-i18n="nav.contrib">Contributions</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
       </nav>
@@ -72,7 +73,7 @@
     <section id="projects" data-tab="projects" class="section container">
       <div class="section-head">
         <p class="eyebrow" data-i18n="proj.eyebrow">Personal &amp; academic</p>
-        <h2 data-i18n="proj.title">Personal and academic projects</h2>
+        <h2 data-i18n="proj.title">Personal projects</h2>
         <p class="section-sub" data-i18n="proj.sub">Built outside my professional work: native Android apps and my bachelor's thesis.</p>
       </div>
 
@@ -88,7 +89,10 @@
             </div>
             <p data-i18n="proj.bloom.desc">Native Android habit-tracking app with streaks, social challenges with friends, home-screen widgets, scheduled reminders and an AI chat assistant that gives personalised insights from the user's weekly habit statistics.</p>
             <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Hilt</li><li>Glance</li><li>Supabase</li><li>AWS Serverless</li><li>LLM</li></ul>
-            <a class="btn btn-primary" href="https://github.com/martajimpac/habittracker" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+            <div class="showcase-links">
+              <a class="btn btn-primary" href="https://github.com/martajimpac/habittracker" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/user-attachments/assets/f129b16b-04d8-49d9-a925-d085b7be61ac" target="_blank" rel="noopener" data-i18n="link.video">▶ Watch the demo</a>
+            </div>
           </div>
           <div class="shots">
             <img src="assets/projects/bloom-home.webp" alt="Bloom: today's habits" width="540" height="1200" loading="lazy" />
@@ -120,7 +124,7 @@
         <article class="showcase showcase--tfg reveal">
           <div class="showcase-body">
             <div class="showcase-title">
-              <img class="app-icon app-icon--xl" src="assets/icons/tfg.svg" alt="" width="84" height="84" />
+              <img class="app-icon app-icon--xl" src="assets/icons/tfg.png" alt="" width="84" height="84" />
               <div>
                 <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · 2025</p>
                 <h3 data-i18n="proj.tfg.title">Machinery Inspection Manager</h3>
@@ -206,18 +210,26 @@
         <p class="section-sub" data-i18n="built.sub">Full ownership of the Android side: architecture, implementation and production releases.</p>
       </div>
 
-      <article class="feature reveal">
-        <div class="feature-badge" data-i18n="built.lead">Sole Android developer</div>
-        <div class="feature-body">
-          <div class="feature-title"><img class="app-icon app-icon--lg" src="assets/icons/com.toools.pescarec.png" alt="" width="64" height="64" /><h3>PescaREC</h3></div>
-          <p class="metric" data-i18n="built.pescarec.metric">50K+ downloads · 99.98% crash-free users</p>
-          <p data-i18n="built.pescarec.desc">
-            A government app where users manage recreational fishing declarations, licences,
-            authorisations and representation procedures. As the only Android developer, I built it
-            from scratch and owned the entire Android side, from the first line of code to production
-            releases and its publication on Google Play.
-          </p>
-
+      <div class="showcases">
+        <article class="showcase showcase--pescarec reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/com.toools.pescarec.png" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="built.lead">Sole Android developer</p>
+                <h3>PescaREC</h3>
+              </div>
+            </div>
+            <p class="metric" data-i18n="built.pescarec.metric">50K+ downloads · 99.98% crash-free users</p>
+            <p data-i18n="built.pescarec.desc">A government app where users manage recreational fishing declarations, licences, authorisations and representation procedures. As the only Android developer, I built it from scratch and owned the entire Android side, from the first line of code to production releases and its publication on Google Play.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Coroutines</li><li>Flow</li><li>WorkManager</li><li data-i18n="tag.publicadmin">Public administration</li></ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.toools.pescarec" target="_blank" rel="noopener" data-i18n="link.play">View on Google Play ↗</a>
+          </div>
+          <div class="shots shots--2">
+            <img src="assets/projects/pescarec-home.webp" alt="PescaREC: home with calendar and licences" width="540" height="1104" loading="lazy" />
+            <img src="assets/projects/pescarec-declaration.webp" alt="PescaREC: first step of a fishing declaration" width="540" height="1104" loading="lazy" />
+          </div>
+          <div class="showcase-extra">
           <h4 class="highlights-title" data-i18n="built.hl.title">Technical highlights</h4>
           <div class="highlights">
             <div>
@@ -237,30 +249,51 @@
               <p data-i18n="built.hl4.d">Production bug fixing and reliability improvements, with 99.98% crash-free users.</p>
             </div>
           </div>
-
-          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Coroutines</li><li>Flow</li><li>WorkManager</li><li data-i18n="tag.publicadmin">Public administration</li></ul>
-          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.pescarec" target="_blank" rel="noopener" data-i18n="link.play">View on Google Play ↗</a>
-        </div>
-      </article>
-
-      <div class="grid cards">
-        <article class="card card-strong reveal">
-          <img class="app-icon" src="assets/icons/com.toools.smartguardian.png" alt="" width="48" height="48" loading="lazy" />
-          <p class="kicker" data-i18n="built.sg.kicker">End to end</p>
-          <h3>Smart Guardian</h3>
-          <p data-i18n="app.smartguardian">Personal safety app featuring automated emergency alerts, GPS location sharing and background monitoring.</p>
-          <ul class="tags"><li data-i18n="tag.safety">Safety</li><li>GPS</li><li data-i18n="tag.background">Background services</li></ul>
-          <a class="link" href="https://play.google.com/store/apps/details?id=com.toools.smartguardian" target="_blank" rel="noopener">Google Play ↗</a>
+          </div>
         </article>
 
-        <article class="card reveal">
-          <img class="app-icon" src="assets/icons/com.tools.riosdeluzva.png" alt="" width="48" height="48" loading="lazy" />
-          <h3>Ríos de Luz</h3>
-          <p data-i18n="app.riosdeluz">Official app for Valladolid's Ríos de Luz route. Users can explore the buildings along the route and read about them, pay from their phone to light them up, and follow the route to each one on a map, much like in Google Maps.</p>
-          <ul class="tags"><li data-i18n="tag.tourism">Tourism</li><li data-i18n="tag.maps">Maps</li><li data-i18n="tag.payments">Payments</li></ul>
-          <a class="link" href="https://play.google.com/store/apps/details?id=com.tools.riosdeluzva" target="_blank" rel="noopener">Google Play ↗</a>
+        <article class="showcase showcase--smartguardian reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/com.toools.smartguardian.png" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="built.sg.kicker">End to end</p>
+                <h3>Smart Guardian</h3>
+              </div>
+            </div>
+            <p data-i18n="app.smartguardian">Personal safety app featuring automated emergency alerts, GPS location sharing and background monitoring.</p>
+            <ul class="tags"><li data-i18n="tag.safety">Safety</li><li>GPS</li><li data-i18n="tag.background">Background services</li></ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.toools.smartguardian" target="_blank" rel="noopener" data-i18n="link.play">View on Google Play ↗</a>
+          </div>
+          <div class="shots shots--2">
+            <img src="assets/projects/smartguardian-actions.webp" alt="Smart Guardian: start a countdown or send an alarm" width="540" height="1104" loading="lazy" />
+            <img src="assets/projects/smartguardian-map.webp" alt="Smart Guardian: last known location of a contact" width="540" height="1104" loading="lazy" />
+          </div>
         </article>
 
+        <article class="showcase showcase--riosdeluz reveal">
+          <div class="showcase-body">
+            <div class="showcase-title">
+              <img class="app-icon app-icon--xl" src="assets/icons/com.tools.riosdeluzva.png" alt="" width="84" height="84" />
+              <div>
+                <p class="kicker" data-i18n="built.sg.kicker">End to end</p>
+                <h3>Ríos de Luz</h3>
+              </div>
+            </div>
+            <p data-i18n="app.riosdeluz">Official app for Valladolid's Ríos de Luz route. Users can explore the buildings along the route and read about them, pay from their phone to light them up, and follow the route to each one on a map, much like in Google Maps.</p>
+            <ul class="tags"><li data-i18n="tag.tourism">Tourism</li><li data-i18n="tag.maps">Maps</li><li data-i18n="tag.payments">Payments</li></ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.tools.riosdeluzva" target="_blank" rel="noopener" data-i18n="link.play">View on Google Play ↗</a>
+          </div>
+          <div class="shots">
+            <figure><img src="assets/projects/riosdeluz-home.webp" alt="Ríos de Luz: home" width="540" height="1104" loading="lazy" /><figcaption data-i18n="shot.rl.home">Home</figcaption></figure>
+            <figure><img src="assets/projects/riosdeluz-map.webp" alt="Ríos de Luz: map of buildings" width="540" height="1104" loading="lazy" /><figcaption data-i18n="shot.rl.map">Map of buildings</figcaption></figure>
+            <figure><img src="assets/projects/riosdeluz-payment.webp" alt="Ríos de Luz: payment summary for lighting up a building" width="540" height="1104" loading="lazy" /><figcaption data-i18n="shot.rl.pay">Payment to light up a building (recreated screen)</figcaption></figure>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="more-title" data-i18n="built.more">More apps developed end to end</h3>
+      <div class="grid cards cards--2">
         <article class="card reveal">
           <img class="app-icon" src="assets/icons/com.toools.ayuntamientoreinosa.png" alt="" width="48" height="48" loading="lazy" />
           <h3>Ayuntamiento de Reinosa</h3>
@@ -297,7 +330,7 @@
     </section>
 
     <!-- CONTRIBUTIONS -->
-    <section id="contributions" data-tab="built" class="section section-alt">
+    <section id="contributions" data-tab="contributions" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow" data-i18n="contrib.eyebrow">Professional · Contributions</p>
@@ -501,6 +534,6 @@
     <p>© <span id="year"></span> Marta Jiménez</p>
   </footer>
 
-  <script src="main.js?v=202612251748"></script>
+  <script src="main.js?v=20261225192035"></script>
 </body>
 </html>
