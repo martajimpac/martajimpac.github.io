@@ -94,7 +94,6 @@ const ES = {
   "built.hl4.d": "Corrección de errores en producción y mejoras de fiabilidad, con un 99,98% de usuarios sin fallos.",
   "built.sg.kicker": "De principio a fin",
   "built.jump": "Ver también otras apps en las que he participado, como FFCV y RFEBM ↓",
-  "built.more": "Más apps desarrolladas de principio a fin",
   "shot.rl.home": "Inicio",
   "shot.rl.map": "Mapa de edificios",
   "shot.rl.pay": "Pago para iluminar un edificio (pantalla recreada)",
