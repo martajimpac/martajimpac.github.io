@@ -21,7 +21,6 @@ const ES = {
   "nav.apps": "Apps profesionales",
   "nav.projects": "Proyectos",
   "nav.skills": "Habilidades",
-  "nav.contact": "Contacto",
 
   "hero.eyebrow": "Desarrolladora Android · Valladolid, España",
   "hero.lead":
@@ -186,9 +185,9 @@ const saved = localStorage.getItem("lang");
 setLang(saved || (navigator.language.toLowerCase().startsWith("es") ? "es" : "en"));
 
 /* ---------- Tabs ----------
-   The nav shows one group of sections at a time. Without JavaScript every section stays visible. */
+   The tab bar shows one group of sections at a time. Without JavaScript every section stays visible. */
 const panels = document.querySelectorAll("[data-tab]");
-const tabLinks = document.querySelectorAll(".nav nav a");
+const tabLinks = document.querySelectorAll(".tabs a");
 
 function showTab(tab) {
   panels.forEach((el) => (el.hidden = el.dataset.tab !== tab));

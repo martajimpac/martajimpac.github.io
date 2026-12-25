@@ -12,19 +12,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202612251624" />
+  <link rel="stylesheet" href="styles.css?v=202612251748" />
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
       <a href="#top" class="logo">marta<span>.</span></a>
-      <nav aria-label="Sections">
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#built" data-i18n="nav.apps">Professional apps</a>
-        <a href="#experience" data-i18n="nav.experience">Experience</a>
-        <a href="#skills" data-i18n="nav.skills">Skills</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
       <button class="lang" id="lang-toggle" type="button" aria-label="Cambiar a español">ES</button>
     </div>
   </header>
@@ -64,6 +57,16 @@
         <div><dt>500K+</dt><dd data-i18n="stats.ffcv">downloads of FFCV, the largest app I contributed to</dd></div>
       </dl>
     </section>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <nav class="container" aria-label="Sections">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#built" data-i18n="nav.apps">Professional apps</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+      </nav>
+    </div>
 
     <!-- PERSONAL PROJECTS -->
     <section id="projects" data-tab="projects" class="section container">
@@ -498,6 +501,6 @@
     <p>© <span id="year"></span> Marta Jiménez</p>
   </footer>
 
-  <script src="main.js?v=202612251624"></script>
+  <script src="main.js?v=202612251748"></script>
 </body>
 </html>
