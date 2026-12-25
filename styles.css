@@ -346,6 +346,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 .showcase--tfg { --tint: #dbe5f6; }
 .showcase-body { padding: 40px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 18px; }
 .showcase-body > p { color: var(--muted); }
+.showcase-body strong { color: var(--ink); font-weight: 600; }
 .showcase-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .showcase-title { display: flex; align-items: center; gap: 18px; }
 .showcase-title .kicker { margin-bottom: 6px; }
@@ -367,6 +368,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 .shots--2 { grid-template-columns: repeat(2, minmax(0, 210px)); justify-content: center; gap: 24px; }
 .shots:has(figure) { align-items: start; align-content: center; }
 .shots figcaption { margin-top: 12px; text-align: center; font-size: .8rem; line-height: 1.35; color: var(--ink); }
+.jump { display: inline-block; margin-top: 16px; }
 .more-title { font-size: 1.6rem; margin: 56px 0 24px; }
 .cards--2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 900px) {

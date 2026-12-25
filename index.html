@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261225192035" />
+  <link rel="stylesheet" href="styles.css?v=20261225192446" />
 </head>
 <body>
   <header class="nav">
@@ -63,7 +63,6 @@
       <nav class="container" aria-label="Sections">
         <a href="#projects" data-i18n="nav.projects">Personal projects</a>
         <a href="#built" data-i18n="nav.apps">Professional apps</a>
-        <a href="#contributions" data-i18n="nav.contrib">Contributions</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
       </nav>
@@ -126,11 +125,11 @@
             <div class="showcase-title">
               <img class="app-icon app-icon--xl" src="assets/icons/tfg.png" alt="" width="84" height="84" />
               <div>
-                <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · 2025</p>
+                <p class="kicker" data-i18n="proj.tfg.kicker">Bachelor's thesis · Real client</p>
                 <h3 data-i18n="proj.tfg.title">Machinery Inspection Manager</h3>
               </div>
             </div>
-            <p data-i18n="proj.tfg.desc">Full-stack app for the Valladolid Defence Sub-Delegation that digitises machinery safety inspections, with guided checklists, automatically generated PDF reports and a unique QR code for each inspection.</p>
+            <p data-i18n="proj.tfg.desc">App built for the <strong>Valladolid Defence Sub-Delegation</strong>. More than an academic project: it was <strong>developed for real use</strong>, as the Sub-Delegation planned to adopt it for its machinery safety inspections. It replaces the manual process with guided checklists, automatically generated PDF reports and a unique QR code for each inspection.</p>
             <ul class="tags"><li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL</li><li>Clean Architecture</li><li>PDF</li><li>QR</li></ul>
             <a class="btn btn-primary" href="https://github.com/martajimpac/tfg_publico" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub ↗</a>
           </div>
@@ -208,6 +207,7 @@
         <p class="eyebrow" data-i18n="built.eyebrow">Professional · Built from scratch</p>
         <h2 data-i18n="built.title">Apps I developed end to end</h2>
         <p class="section-sub" data-i18n="built.sub">Full ownership of the Android side: architecture, implementation and production releases.</p>
+        <a class="link jump" href="#contributions" data-i18n="built.jump">See also the other apps I contributed to, such as FFCV and RFEBM ↓</a>
       </div>
 
       <div class="showcases">
@@ -330,7 +330,7 @@
     </section>
 
     <!-- CONTRIBUTIONS -->
-    <section id="contributions" data-tab="contributions" class="section section-alt">
+    <section id="contributions" data-tab="built" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow" data-i18n="contrib.eyebrow">Professional · Contributions</p>
@@ -472,6 +472,7 @@
           </article>
         </div>
         <p class="footnote" data-i18n="contrib.note">Download figures from Google Play. I also worked on other apps across the iSquad ecosystem, sports federations, tourism, media and public administration.</p>
+        <p class="footnote" data-i18n="contrib.left">I worked on these apps until May 2026, when I left TOOOLS. Other developers may have kept updating them since, so the latest versions on Google Play may include changes that are not my work.</p>
       </div>
     </section>
 
@@ -534,6 +535,6 @@
     <p>© <span id="year"></span> Marta Jiménez</p>
   </footer>
 
-  <script src="main.js?v=20261225192035"></script>
+  <script src="main.js?v=20261225192446"></script>
 </body>
 </html>

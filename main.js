@@ -19,7 +19,6 @@ document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 const ES = {
   "nav.experience": "Experiencia",
   "nav.apps": "Apps profesionales",
-  "nav.contrib": "Colaboraciones",
   "nav.projects": "Proyectos personales",
   "nav.skills": "Habilidades",
 
@@ -94,6 +93,7 @@ const ES = {
   "built.hl4.t": "Fiabilidad en producción",
   "built.hl4.d": "Corrección de errores en producción y mejoras de fiabilidad, con un 99,98% de usuarios sin fallos.",
   "built.sg.kicker": "De principio a fin",
+  "built.jump": "Ver también otras apps en las que he participado, como FFCV y RFEBM ↓",
   "built.more": "Más apps desarrolladas de principio a fin",
   "shot.rl.home": "Inicio",
   "shot.rl.map": "Mapa de edificios",
@@ -119,6 +119,8 @@ const ES = {
   "contrib.downloads": "descargas",
   "contrib.note":
     "Cifras de descargas de Google Play. También he trabajado en otras apps del ecosistema iSquad, federaciones deportivas, turismo, medios y administración pública.",
+  "contrib.left":
+    "Trabajé en estas apps hasta mayo de 2026, cuando dejé TOOOLS. Otros desarrolladores pueden haber seguido actualizándolas, así que las últimas versiones de Google Play pueden incluir cambios que no son obra mía.",
 
   "proj.eyebrow": "Personales y académicos",
   "proj.title": "Proyectos personales",
@@ -129,10 +131,10 @@ const ES = {
   "proj.documind.kicker": "Proyecto personal · Android",
   "proj.documind.desc":
     "App que convierte tus PDF en cuadernos con los que puedes conversar. Usa generación aumentada por recuperación (RAG) para responder solo a partir de los documentos del usuario, citando la fuente y la página de cada respuesta. Desarrollo el proyecto completo: la app en Kotlin Multiplatform, el backend en FastAPI y la búsqueda vectorial. En desarrollo activo.",
-  "proj.tfg.kicker": "Trabajo Fin de Grado · 2025",
+  "proj.tfg.kicker": "Trabajo Fin de Grado · Cliente real",
   "proj.tfg.title": "Gestor de inspecciones de maquinaria",
   "proj.tfg.desc":
-    "App full-stack para la Subdelegación de Defensa de Valladolid que digitaliza las inspecciones de seguridad de maquinaria, con checklists guiados, informes PDF generados automáticamente y un código QR único para cada inspección.",
+    "App desarrollada para la <strong>Subdelegación de Defensa de Valladolid</strong>. Más que un proyecto académico: se creó <strong>para usarse de verdad</strong>, ya que la Subdelegación tenía previsto utilizarla en sus inspecciones de seguridad de maquinaria. Sustituye el proceso manual por checklists guiados, informes PDF generados automáticamente y un código QR único para cada inspección.",
 
   "skills.eyebrow": "Herramientas",
   "skills.title": "Habilidades técnicas",
